@@ -5,7 +5,7 @@ body {
   font-family: Arial, sans-serif;
 }
 
-.user-cards {
+.container {
   display: grid;
   grid-template-columns: repeat(2, 380px);
   gap: 30px;
@@ -19,7 +19,7 @@ body {
   background: #fff;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .card-left {
@@ -33,10 +33,19 @@ body {
   padding: 8px 6px;
 }
 
-.card-left.blue   { background: #2b5fff; }
-.card-left.red    { background: #e53935; }
-.card-left.yellow { background: #ffeb3b; color: #333; }
-.card-left.green  { background: #7cb342; }
+.card-left.blue {
+  background: #2b5fff;
+}
+.card-left.red {
+  background: #e53935;
+}
+.card-left.yellow {
+  background: #ffeb3b;
+  color: #333;
+}
+.card-left.green {
+  background: #7cb342;
+}
 
 .card-left img {
   width: 72px;
