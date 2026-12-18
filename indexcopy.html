@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Card Project</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dropdown">
+        <select id="sortBy">
+            <option value="" selected disabled>Select to sort</option>
+            <option value="level">Level</option>
+            <option value="name">Name</option>
+            <option value="points">Points</option>
+        </select>
+    </div>
+
+    <section class="container">
+        <section id="card-container"></section>
+    </section>
+
+    <!-- jQuery dulu, baru script.js -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
